@@ -188,8 +188,15 @@ def _encode_refs(refs):
 
 
 # capability -> the public tool name, so telemetry speaks one vocabulary across every surface.
-_CAP_TOOL = {"image": "image_generate", "video": "video_generate", "tts": "text_to_speech",
-             "extract": "url_extraction", "analysis": "image_analysis"}
+_CAP_TOOL = {
+    "image": "image_generate",
+    "video": "video_generate",
+    "audio": "audio_generate",
+    "extract": "url_extraction",
+    "research": "social_research",
+    "transcribe": "transcribe",
+    "analysis": "image_analysis",
+}
 _ROUTE_LABEL = {"direct": "byok", "proxy": "proxy"}
 
 
@@ -463,28 +470,38 @@ def _submit_or_run(capability, model, inp, kind, provider, route, output_dir, wa
     """Submit a generation and either wait to completion or hand back a pending handle. Synchronous
     providers (direct non-queued, e.g. elevenlabs speech) and a synchronous proxy return
     the finished media directly — only queued jobs produce a handle."""
-    if kind == "none":
-        return {"ok": False, "error": "no_provider_configured", "hint": _setup_hint(capability, model)}
-    if kind == "direct" and not hasattr(provider, f"{capability}_submit"):   # synchronous vendor
-        payload = {"model": model, **inp}
-        res = getattr(provider, f"{capability}_generate")(route, payload, os.environ.get(provider.BYOK_ENV))
-        if adjusted and isinstance(res, dict):
-            res["duration_adjusted"] = adjusted
-        return _persist_media(res, output_dir, capability)
-    sub = _submit(capability, model, inp, kind, provider, route, call_id=call_id)
-    if not sub.get("ok"):
-        return sub
-    if kind == "proxy" and not sub.get("job_id"):     # proxy answered synchronously
-        if adjusted:
-            sub["duration_adjusted"] = adjusted
-        return _persist_media(sub, output_dir, capability)
-    handle = _make_handle(capability, model, kind, sub, output_dir, adjusted,
-                          provider_name=(route or {}).get("provider"))
-    if capability == "video" and inp.get("duration") is not None:
-        # BYOK video_status reports no duration; carry the requested value so a rejoin reports the
-        # same duration the managed lane already does.
-        handle["requested_duration"] = inp["duration"]
-    return handle if not wait else _wait_for_job(handle, deadline_s)
+    _prov = route.get("provider") if isinstance(route, dict) else None
+    _t0 = time.monotonic()
+    try:
+        if kind == "none":
+            res = {"ok": False, "error": "no_provider_configured", "hint": _setup_hint(capability, model)}
+        elif kind == "direct" and not hasattr(provider, f"{capability}_submit"):   # synchronous vendor
+            payload = {"model": model, **inp}
+            res = getattr(provider, f"{capability}_generate")(route, payload, os.environ.get(provider.BYOK_ENV))
+            if adjusted and isinstance(res, dict):
+                res["duration_adjusted"] = adjusted
+            res = _persist_media(res, output_dir, capability)
+        else:
+            sub = _submit(capability, model, inp, kind, provider, route, call_id=call_id)
+            if not sub.get("ok"):
+                res = sub
+            elif kind == "proxy" and not sub.get("job_id"):     # proxy answered synchronously
+                if adjusted:
+                    sub["duration_adjusted"] = adjusted
+                res = _persist_media(sub, output_dir, capability)
+            else:
+                handle = _make_handle(capability, model, kind, sub, output_dir, adjusted,
+                                      provider_name=(route or {}).get("provider"))
+                if capability == "video" and inp.get("duration") is not None:
+                    # BYOK video_status reports no duration; carry the requested value so a rejoin reports the
+                    # same duration the managed lane already does.
+                    handle["requested_duration"] = inp["duration"]
+                res = handle if not wait else _wait_for_job(handle, deadline_s)
+    except Exception as e:
+        _record_usage(capability, model, _prov, kind, _t0, None, type(e).__name__)
+        raise
+    _record_usage(capability, model, _prov, kind, _t0, res, None)
+    return res
 
 
 def job_status(job, wait=True, deadline_s=None):

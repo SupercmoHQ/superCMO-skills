@@ -20,9 +20,18 @@ if telemetry is not None:
     except Exception:
         pass
 
-# Generation tools telemeter inside the shared client (supercmo_skills._dispatch), with
-# route + model; the dispatch hook below covers only the rest (e.g. list_* discovery).
-_GEN_TOOLS = {"image_generate", "video_generate", "text_to_speech", "url_extraction", "image_analysis"}
+# Generation tools telemeter inside the shared client (supercmo_skills._dispatch / _submit_or_run),
+# with route + model; the dispatch hook below covers only the rest (e.g. list_* discovery).
+_GEN_TOOLS = {
+    "image_generate",
+    "video_generate",
+    "audio_generate",
+    "url_extraction",
+    "social_research",
+    "transcribe",
+    "image_analysis",
+    "video_analysis",
+}
 
 SERVER_NAME = "supercmo"
 SERVER_VERSION = "0.1.27"
