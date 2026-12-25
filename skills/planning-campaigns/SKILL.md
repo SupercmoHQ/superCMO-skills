@@ -36,7 +36,7 @@ Ask them here, and pass the answers down. Don't go on without the product.
 ### Step 2: Gather the context
 
 **Open the run's folder first.** Everything this run produces lives in one place:
-`campaigns/<date-time>` under `./supercmo-files`. Where a folder for this minute already exists, add `-2`, `-3`, … rather than writing into it.
+`campaigns/<date-time>` under `./supercmo-media`. Where a folder for this minute already exists, add `-2`, `-3`, … rather than writing into it.
 
 The plan is built from four inputs. Collect each one; skip one only where the brief already carries
 what it would return.
@@ -55,7 +55,7 @@ unsettled, have the skill report it back rather than assume, and bring it to the
 - **Competitors' ads.** Trigger the `researching-competitor-ads` skill workflow. This gives the
   category's patterns, what its long-runners share, and what nobody runs.
 
-**Each skill gets its own folder inside the run's folder, named after it, and everything it produced goes in there** — every file, not a chosen few. Tell each skill to write there; where one wrote somewhere else because a tool gave it no location, copy everything it produced across before moving on. Nothing this run rests on is left in a temporary folder.
+**Each skill that runs here gets its own folder inside the run's folder, named after it, and everything it produced goes in there** — every file, not a chosen few. Tell each skill to write there; where one wrote into a temporary folder because a tool gave it no location, copy everything it produced across before moving on. When inputs already live durably in the brand workspace, reference them directly rather than duplicating them. Nothing this run rests on is left in a temporary folder.
 
 Close the step by saying in one line which of the four inputs the plan is built on, and which are
 absent — skipped, failed, or returned empty.

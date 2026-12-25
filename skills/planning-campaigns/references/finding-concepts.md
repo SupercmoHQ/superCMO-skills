@@ -10,13 +10,13 @@ Every claim a concept makes traces to something below. No spend, reach, click, c
 
 **From the audit of our own ads:**
 
-- **Held** — arguments with long runs and variants beside them. Proven with this audience.
-- **Failed** — arguments stopped fast. Tests that failed.
+- **Held** — arguments with long runs and variants beside them. Strongest longevity proxy available, not proof of profitable sales.
+- **Stopped quickly** — arguments pulled after a short run. Public ad data does not show why an ad stopped (budget, season, stock, rotation, or performance), so never call a stopped ad failed.
 - **Never tried** — the axes with no ads on them: arguments, offers, casts, audiences.
 
 **From the competitor analysis:**
 
-- **Validated** — patterns shared by the long-runners of more than one competitor.
+- **Recurring** — patterns shared by the long-runners of more than one competitor.
 - **Worn out** — the claims every competitor makes.
 - **Absent** — arguments nobody in the category runs; and arguments present among the stopped ads but gone from the live ones, which were tried and dropped.
 
@@ -43,10 +43,10 @@ Split concepts into separate campaigns only where the findings show one of these
 
 **Draft candidates per campaign up to the count the workflow settled, working down the findings in this order:**
 
-1. **What held.** Rebuild a proven argument a different way: a sharper version of the same claim, or the same claim delivered differently. Label it a refresh.
-2. **What the category proves.** Where more than one competitor's long-runners share a pattern, draft this brand's version of it — this product's proof, this brand's voice, never the competitor ads' words, footage or structure. A pattern holding for one competitor alone is a thinner signal; the candidate says so.
+1. **What held.** Rebuild a long-running argument a different way: a sharper version of the same claim, or the same claim delivered differently. Label it a refresh.
+2. **What recurs across the category.** Where more than one competitor's long-runners share a pattern, draft this brand's version of it — this product's proof, this brand's voice, never the competitor ads' words, footage or structure. A pattern holding for one competitor alone is a thinner signal; the candidate says so.
 3. **What nobody runs, and what we have never tried.** The strongest position in the plan and the least evidenced one, so the candidate carries the reason the gap is an opening rather than a dead end — what in the product or the proof lets this brand make an argument the category doesn't.
-4. **What failed or was dropped.** A candidate only where something is different this time, and it states what.
+4. **What stopped quickly or was dropped.** A candidate only where something is different this time, and it states what.
 5. **The product and the brand alone.** For what the research doesn't reach. Label these reasoned; everything above is evidenced.
 
 Each candidate is a description of the ad plus four fields. The concept and its four fields are the whole handoff — the producer that builds it reads this and nothing else from the plan — so **write it in full** : what the ad opens on, who is in it, what happens beat by beat, what is said or shown, and how it resolves. Write what is filmed or framed, the person, the action, the thing shown, never adjectives about the kind of ad it is: "engaging", "authentic" and "relatable" describe no ad and leave the producer to invent what it actually is.
@@ -58,11 +58,12 @@ Each field carries enough for a fresh reader to build the ad faithfully:
 - **The evidence** — everything the concept rests on, laid out so the producer needn't re-research it: the finding and its counts, or the plain observation about the product, the brand or the buyer; the proof points the ad may use, quoted from the brand profile. Where it draws on another ad, give the local downloaded copy — preferred — or its ad-library URL, and say what to take from it and what to leave, never a reference code that resolves to nothing. 
 - **The format** — what the ad is: a video and roughly how long, a single image ad, a carousel and what its cards do or something else.
 
-Three rules bind every candidate:
+Four rules bind every candidate:
 
 - **No invented proof.** Every statistic, rating, testimonial, award or result comes from the brand profile or the user, quoted as recorded.
 - **No invented commercial terms.** An offer, price, discount, trial or CTA exists only where the brand profile or the user states it. 
 - **No claim the product cannot support.** The product facts bound what can be argued, and anything the brand profile marked unconfirmed never becomes a hook, a headline or a button.
+- **No invented performance metrics or outcomes.** Treat run length as a longevity proxy only — never claim an ad was profitable or failed, or invent conversion/purchase counts, without real spend and conversion data.
 
 ## Step 4 — Select what each campaign keeps
 
