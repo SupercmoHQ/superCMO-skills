@@ -42,7 +42,7 @@ An ad tests a few different **arguments**, not one argument reworded. Pick a han
 - **identity** — speak to who the buyer already is.
 - **the contrarian** — contradict what the category assumes.
 
-Each angle becomes one variant. **Vary the angle, not the words** — a set of the same line with synonyms swapped tests nothing. **A thin brief supports only a few real angles; don't manufacture more** — two honest arguments written well beat eight that are one argument in disguise.
+Each angle becomes one variant. **Vary the angle, not the words** — a set of the same line with synonyms swapped tests nothing. When a set spans multiple channels, still vary the underlying buying angle across variants rather than repeating the same pitch across formats. **A thin brief supports only a few real angles; don't manufacture more** — two honest arguments written well beat eight that are one argument in disguise.
 
 ### Step 3: Read the channel's guide
 
@@ -73,7 +73,7 @@ Say what the picture can't, in the buyer's own language. No filler to reach a li
 ### Step 5: Fit each field to the channel
 
 - **Front-load.** The first words of the primary text (and the headline) carry the message, because the feed truncates the rest behind a "… more". Everything load-bearing sits before the fold the channel's guide names.
-- **Write to the field's budget.** Take each field's limit from the channel guide and write inside it. Where the platform assembles or randomises the fields it's given, each one has to **stand alone** and make sense in any combination — the guide flags where.
+- **Write to the field's character limit.** Take each field's limit from the channel guide and write inside it. Where the platform assembles or randomises the fields it's given, each one has to **stand alone** and make sense in any combination — the guide flags where.
 
 ### Step 6: Make the variants
 
@@ -85,8 +85,8 @@ One variant per angle from Step 2, each a genuinely different argument — a dif
 
 Take each field beside its channel's limit and test it. A field over its limit is a **rewrite, not a trim at the end** — a headline cut mid-word reads worse than a shorter one written whole.
 
-- **Does it fit?** Count the characters against the guide's number for that field.
-- **Is it grounded?** Every claim traces back to Step 1's material. No invented stat, rating or testimonial survives.
+- **Does it fit?** Verify exact character counts programmatically rather than estimating by eye whenever you report counts or check tight limits.
+- **Is it grounded?** Every claim — in the copy and in any accompanying notes — traces back to Step 1's material. No invented stat, rating or testimonial survives.
 - **Is it compliant?** Flag anything the channel restricts — an unsupported claim, personal-attribute phrasing ("are *you* struggling with…"), a before/after in a restricted category — and offer the compliant version rather than shipping it.
 
 ### Step 8: Hand the copy back
