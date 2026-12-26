@@ -79,5 +79,5 @@ contact shadow.
   - One sentence per source, two sources at most. Each extra sentence is another opening for the
     product to get described.
 - Concrete and named: "warm mid-grey seamless paper", not "a neutral background".
-- 150–250 words.
+- Aim for ~150–250 words.
 - Describe only what is visible from the angle you asked for.

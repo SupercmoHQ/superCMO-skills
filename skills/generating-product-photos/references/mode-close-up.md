@@ -60,5 +60,5 @@ to fall away.
 - One property per frame. Texture and polish in the same shot means neither reads.
 - A broad, diffused source lights the same surface flat; raking light is what makes it read.
 - Concrete and named: "hard source at 15° to the surface from camera-left", not "side lighting".
-- 150–250 words.
+- Aim for ~150–250 words.
 - Describe only what is visible at this magnification. There is very little background in frame.
