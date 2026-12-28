@@ -31,8 +31,8 @@ Two parts. The first is fixed and goes into every prompt unchanged. The second i
 
 **Written — the scene only, in this order:**
 
-This mode routes to `gpt-image-2`, which wants short labelled segments on separate lines rather than
-one paragraph. Quote every string exactly as it must appear.
+This mode routes to `gpt-image-2.5`, which wants spec-driven short labelled segments on separate
+lines rather than one paragraph. Quote every string exactly as it must appear.
 
 **Artifact type:** which kind of image this is — a labelled product, a dimension drawing, a contents
 layout, a before-and-after, a side-by-side comparison, a how-to sequence. Naming the artifact buys

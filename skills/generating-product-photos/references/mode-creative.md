@@ -39,6 +39,9 @@ Two parts. The first is fixed and goes into every prompt unchanged. The second i
 
 **Written — the scene only, in this order:**
 
+This mode routes to `flux-3`, which wants clear, direct prose leading with the subject, the one
+physical departure, and lighting/optics.
+
 **Shot type and composition:** the view, camera height, and where the product sits in the frame. It
 must still be recognisable from the angle you pick.
 

@@ -109,8 +109,9 @@ and redrawn text comes back warped.
 
 | Model | Use it when | How it wants the prompt written |
 | --- | --- | --- |
-| `nano-banana-pro` | everything, by default | connected sentences in one narrative paragraph, never a string of keywords |
-| `gpt-image-2` | words or graphics are drawn onto the image, or the layout is a designed one. Not for the product's own printed label — that comes from the reference | short labelled segments on separate lines, not a paragraph |
+| `nano-banana-2.1` | everything, by default | connected sentences in one narrative paragraph, never a string of keywords |
+| `gpt-image-2.5` | words or graphics are drawn onto the image, or the layout is a designed one. Not for the product's own printed label — that comes from the reference | spec-driven short labelled segments on separate lines (not a paragraph), quoting every drawn string verbatim; leave ratio and resolution to the tool parameters |
+| `flux-3` | art-directed **creative** concepts where theatrical lighting, dramatic staging or high-craft editorial composition leads the frame | clear, direct prose leading with the subject, the physical departure, and optics |
 | `seedream-5` | another model refused, or keeps failing | a description rather than keywords, leading with whatever matters most |
 
 If the user has explicitly named a model, then use that first.
