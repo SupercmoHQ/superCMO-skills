@@ -18,10 +18,10 @@ the headline only. A field left empty drops out of that placement.
 ## Limits and the fold
 
 Meta publishes these as **recommendations tied to truncation**, not hard entry caps — you can type more,
-but the feed hides it. Treat the recommended number as the working budget, and **verify live in Ads
+but the feed hides it. Treat the recommended number as the recommended character limit, and **verify live in Ads
 Manager, since Meta doesn't publish exact hard numbers and they drift.**
 
-| Field | Working budget | Notes |
+| Field | Recommended character limit | Notes |
 | --- | --- | --- |
 | Primary text | ~125 characters before the fold | collapses behind "… See more"; most people never expand |
 | Headline | ~27 characters | truncates on feed past this |
