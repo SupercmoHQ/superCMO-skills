@@ -40,7 +40,7 @@ none of them touch the product.
 The only exception is the user asking for the change outright. *"Show it open"* is an instruction;
 *"show it being used"* is not.
 
-## Photographic & Art Directionx
+## Photographic & Art Direction
 
 To achieve high-end, magazine-grade photography, silently select two distinct commercial photographers whose work best aligns with the specific product and user requirements. Imagine if they collaborated on this shot: how would they frame it? What color palette, props, lighting, and staging would they use? Translate their combined visual language into concrete physical terms and studio values.
 
@@ -79,8 +79,9 @@ Two rules:
 ## Shadow
 
 - Every shadow falls away from the key you named. One leaning back toward it reads as broken instantly.
-- **Ask for the contact shadow by name** — the dark seam where the object meets what it rests on. No
-  model adds it unprompted, and its absence is the commonest reason a product reads as pasted on.
+- **Whenever the product rests on a surface, ask for the contact shadow by name** — the dark seam
+  where the object meets what it rests on (skip for airborne or hand-held frames). No model adds it
+  unprompted, and its absence is the commonest reason a grounded product reads as pasted on.
 - Give every shadow a direction, a length and an edge. Missing any of the three, it renders as a grey
   smear pooled underneath.
 - Shadow edge carries the source's quality, so never ask for a soft key and a crisp-edged shadow at
@@ -97,12 +98,12 @@ Read a surface by what it does with light:
 - **Transmissive** — reads by what passes through it and by its edges, so light it from behind or
   the side.
 
-Then:
+Then (for scene surfaces — and for the product itself only when no reference photo is attached):
 
 - **Name the micro-detail that proves the material** — weave, grain, tool marks, whatever that
   surface actually has. A category name on its own renders nothing.
 - **Ask for the gloss to come off.** These models coat everything in one uniform sheen; naming the
-  real texture is what removes it, and quality words will not.
+  real surface texture is what removes it, and quality words will not.
 - **The surface underneath is a material too** — it sets the contact shadow, and on anything glossy
   it is half of what the product reflects.
 

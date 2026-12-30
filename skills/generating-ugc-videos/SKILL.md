@@ -25,7 +25,7 @@ clips are always joined, hard cuts, no transitions.
 
 ### Step 1: Read what you have
 
-- **A product image or URL** → hand it to `analyzing-products` for what the product is, how a person
+- **A product image or URL** → hand it to `analyzing-products` (along with any written product context) for what the product is, how a person
   physically uses it, which parts open or move, and what must stay identical wherever it appears.
 - **Run `image_analysis` on every image supplied**, not only the product — what each one shows, and
   whatever the product facts leave out.
@@ -110,7 +110,7 @@ length is the number of primary actions it can carry. Write the story to that nu
 
 These never render, so no part of the story asks for them:
 
-- Anything finer than a whole hand movement — working a clasp, a zip, a drawstring, a pump head.
+- Anything finer than a whole hand movement — working a clasp, a zip, a drawstring, a pump head, a dropper.
 - Two motions treated as one, or a second object handled in the same breath as the first.
 - **A change of state.** Where the product needs to be open, worn or empty, the panel arrives with it
   already so; the transition itself is never rendered.
@@ -141,8 +141,8 @@ Nothing has been generated yet, and everything after this step costs money. Get 
 
 Show, written out, in one brief, to the point message:
 
-- **The creator** — who they are, their age, enthnicity, how they look, what they're wearing, where they are, etc.
-- **What's on screen in each clip** — the setting, what happens, where the product is. Keep this brief and focus on the high level concept rather than stating all small technical details. 
+- **The creator** — who they are, their age, ethnicity, how they look, what they're wearing, where they are, etc.
+- **What's on screen in each clip** — the setting, what happens, where the product is. Keep it brief while preserving Step 5's state cuts.
 - **What's said in each clip** — the script from Step 6, word for word.
 
 Then ask whether it's right, and say plainly that they can change any of it — the person, the
@@ -159,7 +159,7 @@ carry on.
 **Where the user has already settled who that is** — named in the brief, or confirmed in Step 2 —
 their supplied photo *is* the creator image. Skip this step.
 
-Otherwise trigger the `generating-ai-actors` skill workflow:
+Otherwise load and follow `generating-ai-actors` before calling `image_generate` (finish casting before loading later steps):
 
 1. The person from the approved concept — same age, wardrobe and setting, not a fresh invention.
 2. Their hands are empty. The product arrives later as its own reference.

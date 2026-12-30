@@ -18,13 +18,14 @@ Marketplace listing galleries are out of scope, and a finished advertisement —
 
 ### Step 1: Read what you have
 
-- **A product image or URL is available** → hand it to `analyzing-products`, and take four things
-  back: what the product is; **how a person physically uses it** — sprayed, pumped,
-  worn, etc.; which parts open or move, and in what order; and the details that have to stay identical wherever it appears. 
-- **Look at the image before you describe it.** Take the product only from what the image shows —
-  not the brief, not the filename, not the product name. Run `image_analysis` and ask it for
-  everything this shoot needs that the product facts leave out — how the surfaces take light, and
-  whatever else the frame you end up building will have to describe.
+- **An e-commerce URL is supplied, or an image is not directly visible in conversation** (e.g. a
+  file path only) → hand it to `analyzing-products` (or run `image_analysis`) to extract clean
+  reference images and product facts.
+- **A product photo is directly visible** → inspect it directly before writing (no redundant
+  `image_analysis` call needed). Take the product only from what the image shows — not guesses from
+  the brief or filename — establishing four things in your working notes: what the product is;
+  **how a person physically uses it** (sprayed, pumped, worn, etc.); which parts open or move; and
+  how its surfaces take light plus the details that must stay identical wherever it appears.
 - **Product not supplied** → don't guess at the product. It becomes the first thing Step 2 asks for.
 
 ### Step 2: Interview
@@ -76,25 +77,27 @@ Route on what the image is *for*, not on a matched word.
 - **The brief asks for something unexpected, surprising or scroll-stopping** → **creative**, even when
   it also names a placement.
 
-### Step 4: Write the product description
+### Step 4: Establish the product notes
 
-You read the mode guide in Step 3, so you know what this shot has to show. Write one description of
-the product, and reuse it unchanged in every prompt you send.
+You read the mode guide in Step 3, so you know what this shot has to show.
 
-**How much to write depends on whether a photo is going with the call.** With a reference attached,
-the photo carries identity and the description covers only what it cannot: the angle you want, the
-state the moving parts are in, the action being performed. With no reference, the description is all
-the model has, so it carries the product in full from the list below.
+**How much enters the prompt depends on whether a photo is going with the call.** With a reference
+photo attached, the photo and the fixed block carry identity — keep your reading of form, material
+and finish in your notes to pick the lighting and setting, and put **only** what the photo cannot
+show into the prompt (the angle you want, the action being performed, or the underside for a
+floating shot). Never re-describe the product's colour, material or parts in the prompt. With no
+reference photo, write one full product description from the list below and reuse it unchanged in
+every prompt you send:
 
 - **Form** — shape, proportion, how it sits or stands, or whatever else pins the silhouette down.
-- **Closure and moving parts** — a cap, a hinge, a zip, whatever this product has, and whether the
-  shot wants it open or shut.
+- **Closure and moving parts** — a cap, a hinge, a zip, whatever this product has. Keep the
+  reference photo's existing state (**closed stays closed, open stays open**) unless the user
+  explicitly asked to open, pour or disassemble it.
 - **Materials and finish, surface by surface** — matte or gloss, brushed, woven, translucent or
   something else.
-- **The action, wherever the frame has one** — the specific thing being done to the product, taken
-  from the mechanic Step 1 established rather than invented to suit the composition. Write it as the
-  physical movement it is, and say what the product is doing at that instant: what has left it, what
-  is about to, which part has moved, etc.
+- **The action, wherever the frame has one** — the specific thing being done with the product, taken
+  from the mechanic Step 1 established rather than invented to suit the composition, without
+  changing the product's state unless the user asked outright.
 
 The mode guide decides how much of this the prompt carries — the whole product for some, a single
 property for a close crop, one description per item where several share the frame.
@@ -106,16 +109,17 @@ and redrawn text comes back warped.
 
 | Model | Use it when | How it wants the prompt written |
 | --- | --- | --- |
-| `nano-banana-pro` | everything, by default | connected sentences in one narrative paragraph, never a string of keywords |
-| `gpt-image-2` | words or graphics are drawn onto the image, or the layout is a designed one. Not for the product's own printed label — that comes from the reference | short labelled segments on separate lines, not a paragraph |
+| `nano-banana-2.1` | everything, by default | connected sentences in one narrative paragraph, never a string of keywords |
+| `gpt-image-2.5` | words or graphics are drawn onto the image, or the layout is a designed one. Not for the product's own printed label — that comes from the reference | spec-driven short labelled segments on separate lines (not a paragraph), quoting every drawn string verbatim; leave ratio and resolution to the tool parameters |
+| `flux-3` | art-directed **creative** concepts where theatrical lighting, dramatic staging or high-craft editorial composition leads the frame | clear, direct prose leading with the subject, the physical departure, and optics |
 | `seedream-5` | another model refused, or keeps failing | a description rather than keywords, leading with whatever matters most |
 
 If the user has explicitly named a model, then use that first.
 
 ### Step 6: Write the prompt
 
-- Follow the mode guide from Step 3 to write the prompts, carrying the product description from
-  Step 4 into each one. 
+- Follow the mode guide from Step 3 to write the prompts, carrying from Step 4 only what a
+  reference photo cannot show (or the full description when no reference photo is attached).
 - Read `references/photographic-craft.md` before writing. It carries the language for light, shadow,
   colour, material and optics; the style anchor to pick before the first sentence; and the two fixed
   blocks that close every prompt.
@@ -219,7 +223,7 @@ Requests generate independently, so build the continuity in:
 
 ## Reference
 
-**Mode guides** — read the one you routed to; each ends with a checklist to read your prompt against:
+**Mode guides** — read the one you routed to; each ends with rules for the written part to check your prompt against:
 
 - `references/mode-studio.md` — the background and its brightness, true colour, sharpness, shadow.
 - `references/mode-lifestyle.md` — place, hour, motivated light, and what keeps the product the subject.

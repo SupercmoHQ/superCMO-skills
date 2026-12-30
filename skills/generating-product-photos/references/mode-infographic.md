@@ -31,8 +31,8 @@ Two parts. The first is fixed and goes into every prompt unchanged. The second i
 
 **Written — the scene only, in this order:**
 
-This mode routes to `gpt-image-2`, which wants short labelled segments on separate lines rather than
-one paragraph. Quote every string exactly as it must appear.
+This mode routes to `gpt-image-2.5`, which wants spec-driven short labelled segments on separate
+lines rather than one paragraph. Quote every string exactly as it must appear.
 
 **Artifact type:** which kind of image this is — a labelled product, a dimension drawing, a contents
 layout, a before-and-after, a side-by-side comparison, a how-to sequence. Naming the artifact buys
@@ -55,7 +55,8 @@ Where you can't tell, ask the user rather than pointing at a guess.
 **Leader lines:** short, crossing nothing, angled off horizontal and off vertical and off any product
 edge beside them, ending on the feature with a level elbow under the label.
 
-**Graphic style:** typeface, line weight and how the arrows terminate, held fixed across a set.
+**Graphic style:** letterform character (describe by character rather than naming a font), line
+weight and how the arrows terminate, held fixed across a set.
 
 **Scale or comparison device:** for a size claim, an object the viewer already knows the size of,
 placed in the product's plane. For halves or steps, they match in everything except the one thing
@@ -66,7 +67,8 @@ Every claim drawn on the frame is one the brand can stand behind. No invented ba
 **Rules for the written part**
 
 - Say nothing about the product itself — no colour, no material, no parts. The fixed block and the
-  reference photo carry all of it.
+  reference photo carry all of it. Pointing a leader line at a region of the product is pointing,
+  not describing — never name its colour, material or finish.
 - **Writing the light:**
   - Where it comes from and how it behaves, never what it reveals. A lighting sentence that reaches
     for a ridge, a grain, a seam, a pore, a scratch or a sheen has stopped describing light and

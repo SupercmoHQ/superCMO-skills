@@ -39,6 +39,9 @@ Two parts. The first is fixed and goes into every prompt unchanged. The second i
 
 **Written — the scene only, in this order:**
 
+This mode routes to `flux-3`, which wants clear, direct prose leading with the subject, the one
+physical departure, and lighting/optics.
+
 **Shot type and composition:** the view, camera height, and where the product sits in the frame. It
 must still be recognisable from the angle you pick.
 
@@ -79,5 +82,5 @@ contact shadow.
   - One sentence per source, two sources at most. Each extra sentence is another opening for the
     product to get described.
 - Concrete and named: "warm mid-grey seamless paper", not "a neutral background".
-- 150–250 words.
+- Aim for ~150–250 words.
 - Describe only what is visible from the angle you asked for.

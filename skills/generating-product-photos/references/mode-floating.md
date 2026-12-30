@@ -47,7 +47,7 @@ anywhere.
 **Motion:** whatever movement the shot has caught part-way through. Held perfectly still, the product
 reads as a cut-out pasted on.
 
-**Companion elements:** : Surround the product with floating props that reflect its function or aesthetic vibe (ranging from raw ingredients and liquid splashes to thematic items like luxury fabrics). Suspend these items at varying heights and distances, ensuring each casts a distinct shadow on the surface below. Limit to a maximum of 5 unique element types (multiples of the same item are fine) to keep the scene uncluttered.
+**Companion elements:** Surround the product with floating props that reflect its function or aesthetic vibe (ranging from raw ingredients and liquid splashes to thematic items like luxury fabrics). Suspend these items at varying heights and distances, ensuring each casts a distinct shadow on the surface below. Limit to a maximum of 5 unique element types (multiples of the same item are fine) to keep the scene uncluttered.
 
 **Surface and background:** named colour and material, plain enough for the displaced shadows to
 read. A tone that shifts across the frame rather than one flat value gives the air some depth.
@@ -75,5 +75,5 @@ into the background, a second source behind and to one side lifts it clear.
   - One sentence per source, two sources at most. Each extra sentence is another opening for the
     product to get described.
 - Concrete and named: "warm mid-grey seamless paper", not "a neutral background".
-- 150–250 words.
+- Aim for ~150–250 words.
 - Describe only what is visible from the angle you asked for.
