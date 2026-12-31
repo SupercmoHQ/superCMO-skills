@@ -15,6 +15,8 @@ Just provide a product photo and a brief. The agent extracts the product details
 
 *The open-source alternative to closed AI marketing agents.*
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-supercmohq-supercmo-skills-706942d7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-supercmohq-supercmo-skills-706942d7)
+
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/SupercmoHQ/superCMO-skills/validate.yml?branch=main&label=CI)](https://github.com/SupercmoHQ/superCMO-skills/actions)
 
